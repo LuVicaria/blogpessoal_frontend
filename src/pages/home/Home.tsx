@@ -77,7 +77,7 @@ function Home() {
                             style={{
                                 width: "66%"
                             }}
-                        />
+                        /> 
                     </div>
                 </div>
             </div>
